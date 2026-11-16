@@ -465,6 +465,7 @@ const projectsByPageCode = {
         "[10-2025-0198618] Method for Hallucination Mitigation and Automatic Labeling of Visual Grounding Dataset",
         "[10-2025-0152446] Device and Method for Learning Vision-Language Model",
         "[10-2025-0142207] Method and Apparatus for Automatically Generating Learning Data for Referring Expression Comprehension using Multiple AI Models",
+        "[10-2026-0228401] Method and Apparatus for Video Anomaly Detection using Anomaly Score-Based Segmentation and Adaptive Observation Budget Allocation",
       ],
     },
     {
